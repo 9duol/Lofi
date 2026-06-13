@@ -1,0 +1,30 @@
+# FFmpeg binaries
+ffmpeg/
+ffmpeg.zip
+
+# Temporary files
+cookies.txt
+get2_headers.txt
+h1.txt
+h2.txt
+h3.txt
+headers.txt
+headers2.txt
+post_headers.txt
+
+# HTML temp files
+login1.html
+login_page.html
+overview.html
+packages.html
+packages_page.html
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# IDE
+.vscode/
+.idea/
